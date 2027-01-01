@@ -77,3 +77,4 @@ b,strong{font-weight:600}
 .dentro body{padding-left:0}.dentro main{padding-top:76px;padding-bottom:32px}.dentro .toast{bottom:24px}.dentro [href="#lembretes"]{display:none}@media(min-width:900px){.dentro .hoje .lado{top:76px}}
 @media(max-width:480px){.dentro nav{gap:4px;padding:8px 10px 10px}.dentro nav a{flex:1 1 auto;justify-content:center;padding:0 6px;font-size:.94rem}}
 .linha-aula{display:flex;justify-content:space-between;gap:12px;align-items:baseline;color:inherit;text-decoration:none;min-height:30px}.linha-aula small{color:var(--mut);white-space:nowrap}
+.cargos{display:flex;gap:8px;margin-bottom:18px}.cargos button{min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:22px;background:var(--card);color:var(--txt);font:inherit;line-height:1.15;text-align:center}.cargos [aria-pressed=true]{background:var(--prim);color:var(--sobre);border-color:var(--prim)}
